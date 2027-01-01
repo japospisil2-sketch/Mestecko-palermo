@@ -1,5 +1,8 @@
 {
   "appId": "cz.jarda.ohenuchatek",
   "appName": "Oheň u chatek",
-  "webDir": "www"
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
 }
